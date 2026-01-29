@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | SDE & AI Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">user_001<span class="cursor">_</span></div>
+        <ul class="nav-links">
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certifications</a></li>
+            <li><a href="#finds">Log</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>HELLO WORLD.</h1>
+            <p class="subtitle">I am a <span class="highlight">Student</span> exploring</p>
+            <div class="domains">
+                <span class="tag">SDE</span>
+                <span class="tag">AI/ML ENGINEER</span>
+                <span class="tag">STATISTICS</span>
+            </div>
+            <br>
+            <a href="#contact" class="btn-main">INITIALIZE COMMUNICATION</a>
+        </div>
+    </section>
+
+    <section id="projects" class="section-container">
+        <h2 class="section-title">>> PROJECT_DIRECTORY</h2>
+        <div class="project-grid">
+            
+            <a href="https://github.com/yourusername/project1" target="_blank" class="project-card">
+                <div class="card-content">
+                    <h3>Project Title 01</h3>
+                    <p class="tech-stack">[ Python, TensorFlow, Pandas ]</p>
+                    <p class="description">Brief description of the project architecture and the problem it solves.</p>
+                </div>
+                <div class="card-arrow">➜</div>
+            </a>
+
+            <a href="https://github.com/yourusername/project2" target="_blank" class="project-card">
+                <div class="card-content">
+                    <h3>Project Title 02</h3>
+                    <p class="tech-stack">[ Java, Spring Boot, MySQL ]</p>
+                    <p class="description">Brief description of the backend logic and database optimization techniques.</p>
+                </div>
+                <div class="card-arrow">➜</div>
+            </a>
+
+            <a href="#" target="_blank" class="project-card">
+                <div class="card-content">
+                    <h3>Project Title 03</h3>
+                    <p class="tech-stack">[ R, Statistics, Visualization ]</p>
+                    <p class="description">Statistical analysis model or data visualization dashboard.</p>
+                </div>
+                <div class="card-arrow">➜</div>
+            </a>
+
+        </div>
+    </section>
+
+    <section id="certificates" class="section-container">
+        <h2 class="section-title">>> CERT_STREAM</h2>
+        <div class="slider-container">
+            <div class="slider-track">
+                <div class="slide"><img src="https://via.placeholder.com/300x200/000000/00f3ff?text=Cert+1" alt="Certificate 1"></div>
+                <div class="slide"><img src="https://via.placeholder.com/200x300/000000/00f3ff?text=Cert+2+Portrait" alt="Certificate 2"></div>
+                <div class="slide"><img src="https://via.placeholder.com/300x200/000000/00f3ff?text=Cert+3" alt="Certificate 3"></div>
+                <div class="slide"><img src="https://via.placeholder.com/300x200/000000/00f3ff?text=Cert+4" alt="Certificate 4"></div>
+                
+                <div class="slide"><img src="https://via.placeholder.com/300x200/000000/00f3ff?text=Cert+1" alt="Certificate 1"></div>
+                <div class="slide"><img src="https://via.placeholder.com/200x300/000000/00f3ff?text=Cert+2+Portrait" alt="Certificate 2"></div>
+                <div class="slide"><img src="https://via.placeholder.com/300x200/000000/00f3ff?text=Cert+3" alt="Certificate 3"></div>
+                <div class="slide"><img src="https://via.placeholder.com/300x200/000000/00f3ff?text=Cert+4" alt="Certificate 4"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="finds" class="section-container">
+        <h2 class="section-title">>> DISCOVERY_LOG</h2>
+        <div class="log-container">
+            <ul class="log-list">
+                <li class="log-item">
+                    <span class="log-date">[2023-10]</span> Found an efficient way to handle large datasets using <span class="highlight">Polars</span> instead of Pandas.
+                </li>
+                <li class="log-item">
+                    <span class="log-date">[2023-09]</span> Interesting paper on <em>"Attention Is All You Need"</em> - revisiting the transformer architecture basics.
+                </li>
+                <li class="log-item">
+                    <span class="log-date">[2023-08]</span> Discovered a cool VIM shortcut for rapid code editing.
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact" class="footer-section">
+        <div class="footer-content">
+            <h2>END_OF_LINE</h2>
+            <div class="social-links">
+                <a href="mailto:your.email@example.com" class="social-btn">Email</a>
+                <a href="https://linkedin.com/in/yourprofile" class="social-btn">LinkedIn</a>
+                <a href="https://github.com/yourusername" class="social-btn">GitHub</a>
+            </div>
+            <p class="copyright">© <span id="year"></span> | Designed by User_001</p>
+        </div>
+    </section>
+
+    <script>
+        // Simple script to set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
